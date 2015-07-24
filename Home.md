@@ -7,7 +7,7 @@ It configures:
 - Chromium web browser in kiosk mode
 - X Window System
 - EDIMAX-compatible Wifi dongle
-- An SD Card (8GB capacity)
+- An SD Card (at least 8GB capacity)
 
 Additionally, there are add-ons for:
 
