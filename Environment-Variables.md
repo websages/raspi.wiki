@@ -4,8 +4,6 @@ Set on the host machine.
 
 - `PI_IP_ADDRESS` - Used for applying configuration to a particular running Raspberry Pi (required)
 - `SSH_PUBLIC_KEY_PATH` - Used for password-less login to the Raspberry Pi (defaults to `~/.ssh/id_rsa.pub`)
-- `WIFI_ACCESS_POINT` - The access point to connect to via WiFi
-- `WIFI_PASSWORD` - The Password to use when connecting to WiFi
 
 ## Configuration
 
