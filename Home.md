@@ -11,7 +11,7 @@ It configures:
 
 Additionally, there are add-ons for:
 
-- `[motion](http://www.lavrsen.dk/foswiki/bin/view/Motion/WebHome)` for broadcasting/recording video with a RasPi camera module
+- [`motion`](http://www.lavrsen.dk/foswiki/bin/view/Motion/WebHome) for broadcasting/recording video with a RasPi camera module
 
 ## Assumptions
 
@@ -28,7 +28,7 @@ Additionally, there are add-ons for:
 - Obtain an IP address for the Pi
 - Clone this repository to a host machine (not the Pi itself)
  - `git clone git@github.com:websages/raspi.git ~/raspi`
-- Run the `[mkraspi](https://github.com/websages/raspi/blob/master/sd_build/mkraspi)` script in the `sd_build` folder
+- Run the [`mkraspi`](https://github.com/websages/raspi/blob/master/sd_build/mkraspi) script in the `sd_build` folder
  - `cd sd_build/ && mkraspi`
 
 ### Configuring Dashing
