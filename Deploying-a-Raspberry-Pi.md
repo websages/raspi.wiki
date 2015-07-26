@@ -75,4 +75,5 @@ Your Raspberry Pi is now configured. To re-run this configuration, use:
 
   mkraspi officepi
 
-Thanks for using MkRasPi!```
+Thanks for using MkRasPi!
+```
