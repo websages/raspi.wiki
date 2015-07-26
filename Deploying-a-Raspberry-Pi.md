@@ -1,13 +1,16 @@
 **DRAFT**
 
-```bash
+Configuration options for the script itself.
 
+```yml
 pi_username: pi
 pi_password: raspberry
 identity_file: ~/.ssh/id_rsa.pub
+```
 
+Output of a configuration run:
 
-
+```
 --------------------
  Welcome to MkRasPi
 --------------------
